@@ -3,6 +3,8 @@ title: SwipeClean Privacy Policy
 permalink: /swipeclean/privacy-policy.html
 ---
 
+# SwipeClean Privacy Policy
+
 _Last updated: 14 December 2026_
 
 SwipeClean ("the app") is made by Aadarsh Nagrath ("we", "us"). This policy explains what
