@@ -49,6 +49,13 @@ We use RevenueCat to confirm the purchase and restore it on reinstall. RevenueCa
 anonymous app user ID, your purchase history and basic device information.
 RevenueCat's privacy policy: <https://www.revenuecat.com/privacy>
 
+## Crash reports (Sentry)
+
+If the app crashes or hits an error, a crash report is sent to Sentry, our crash-reporting service,
+so we can fix it. A report contains the error and where in the code it happened, the app version,
+and device information (model, OS version). It **never** includes your photos, videos,
+screenshots of the app or your name. Sentry's privacy policy: <https://sentry.io/privacy/>
+
 ## Children
 
 SwipeClean is not directed at children under 13, and we don't knowingly collect information
@@ -56,7 +63,7 @@ from them.
 
 ## Data retention and deletion
 
-We store no personal data ourselves. Data held by Google (AdMob, Play) and RevenueCat is kept
+We store no personal data ourselves. Data held by Google (AdMob, Play), RevenueCat and Sentry is kept
 according to their policies. To ask about deleting purchase records linked to your anonymous app
 user ID, contact us at the address below.
 
