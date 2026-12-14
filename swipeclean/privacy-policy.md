@@ -53,7 +53,8 @@ RevenueCat's privacy policy: <https://www.revenuecat.com/privacy>
 
 If the app crashes or hits an error, a crash report is sent to Sentry, our crash-reporting service,
 so we can fix it. A report contains the error and where in the code it happened, the app version,
-and device information (model, OS version). It **never** includes your photos, videos,
+device information (model, OS version), and an approximate location (city/country) worked out
+from your IP address. Sentry doesn't store the IP address itself. It **never** includes your photos, videos,
 screenshots of the app or your name. Sentry's privacy policy: <https://sentry.io/privacy/>
 
 ## Children
